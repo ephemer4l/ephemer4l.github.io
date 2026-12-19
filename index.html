@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Efe İzbudak - Mathematics Researcher">
+    <meta name="description" content="Efe Izbudak - Mathematics Researcher">
     <meta name="robots" content="index, follow">
     <meta name="color-scheme" content="light dark">
     <link rel="canonical" href="https://ephemer4l.me/">
-    <link rel="alternate" type="application/rss+xml" title="Efe İzbudak — Blog" href="https://ephemer4l.me/feed.xml">
+    <link rel="alternate" type="application/rss+xml" title="Efe Izbudak — Blog" href="https://ephemer4l.me/feed.xml">
 
     <!-- Open Graph / Social Media Meta Tags -->
-    <meta property="og:title" content="Efe İzbudak | Mathematics Researcher">
+    <meta property="og:title" content="Efe Izbudak | Mathematics Researcher">
     <meta property="og:description" content="MSc Student in Mathematics at Universität Hamburg. Interests: Higher structures and derived geometry.">
     <meta property="og:type" content="profile">
     <meta property="og:url" content="https://ephemer4l.me/">
@@ -18,22 +18,22 @@
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Efe İzbudak">
+    <meta name="twitter:title" content="Efe Izbudak">
     <meta name="twitter:description" content="Mathematics Researcher at Universität Hamburg.">
     <meta name="twitter:image" content="https://ephemer4l.me/profile.png">
 
     <!-- Favicon (FontAwesome Infinity Icon), in the CV's maroon -->
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 512'><path fill='%23AD2231' d='M67.2 173.2C26.1 202.9 0 252 0 304c0 88.4 71.6 160 160 160c59.3 0 111-32.2 139.5-81.6l8.5-14.7 8.5 14.7C345 431.8 396.7 464 456 464c88.4 0 160-71.6 160-160c0-52-26.1-101.1-67.2-130.8C507.7 143.5 453.3 128 400 128c-52 0-101.1 26.1-130.8 67.2l-21.2 29.5-21.2-29.5C197.1 154.1 148 128 96 128c-53.3 0-107.7 15.5-148.8 45.2zM400 192c32.4 0 65 10.5 90.6 29.4C516.3 240.2 536 271.4 536 304c0 44.2-35.8 80-80 80c-26.7 0-51-13.1-65.7-34.8L350.5 280.4c-16.7-24.6-45.7-39.4-75.7-39.4c-4.2 0-8.4 .3-12.6 .9L311.4 173.6c27-29.7 65.6-45.6 104.6-45.6zM151.7 172.9c16.7 24.6 45.7 39.4 75.7 39.4c4.2 0 8.4-.3 12.6-.9l-49.2 68.3c-27 29.7-65.6 45.6-104.6 45.6c-32.4 0-65-10.5-90.6-29.4C19.7 267.8 0 236.6 0 204c0-44.2 35.8-80 80-80c26.7 0 51 13.1 65.7 34.8L185.5 231.6l-33.8-58.7z'/></svg>">
 
-    <title>Efe İzbudak | ephemer4l</title>
+    <title>Efe Izbudak | ephemer4l</title>
 
     <!-- Schema.org JSON-LD Structured Data for Google -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
-      "name": "Efe İzbudak",
-      "alternateName": "ephemer4l",
+      "name": "Efe Izbudak",
+      "alternateName": ["Efe İzbudak", "ephemer4l"],
       "url": "https://ephemer4l.me/",
       "image": "https://ephemer4l.me/profile.png",
       "jobTitle": "Mathematics Researcher",
@@ -91,13 +91,13 @@
             overflow-wrap: break-word;
         }
 
-        main, footer {
-            max-width: 43rem;
+        .page, footer {
+            max-width: 62rem;
             margin: 0 auto;
-            padding: 0 1.25rem;
+            padding: 0 1.5rem;
         }
 
-        main { padding-top: 3.5rem; }
+        .page { padding-top: 3.25rem; }
 
         p { margin: 0 0 0.9rem; text-wrap: pretty; }
 
@@ -118,29 +118,40 @@
             border-radius: 1px;
         }
 
-        /* Header: name and contact on the left, photo on the right,
-           as the CV sets name and contact details. */
+        /* Header in three columns, as the CV sets its header:
+           photo, name and positions, contact details on the right. */
         .masthead {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            gap: 1.75rem;
-            margin-bottom: 2rem;
+            display: grid;
+            grid-template-columns: 8.5rem minmax(0, 1fr) auto;
+            column-gap: 1.75rem;
+            align-items: start;
+            margin-bottom: 2.5rem;
+        }
+
+        .portrait {
+            width: 8.5rem;
+            height: 8.5rem;
+            object-fit: cover;
+            border: 1px solid var(--line);
+            border-radius: 2px;
         }
 
         h1 {
-            margin: 0 0 0.4rem;
-            font-size: 2.6rem;
+            margin: 0.1rem 0 0.5rem;
+            font-size: 2.5rem;
             font-weight: 400;
             line-height: 1.1;
             color: var(--accent);
         }
 
-        .masthead p { margin: 0 0 0.15rem; }
+        .masthead p { margin: 0 0 0.1rem; }
 
-        .contact { margin-top: 0.8rem !important; }
+        .contact {
+            padding-top: 0.4rem;
+            text-align: right;
+        }
 
-        .profiles {
+        .links {
             display: flex;
             flex-wrap: wrap;
             list-style: none;
@@ -148,21 +159,24 @@
             padding: 0;
         }
 
+        .contact .links { justify-content: flex-end; }
+
         /* The slash follows each link, so a wrapped line never starts with one. */
-        .profiles li:not(:last-child)::after {
+        .links li:not(:last-child)::after {
             content: "/";
             color: var(--detail);
             padding: 0 0.45em;
         }
 
-        .portrait {
-            flex: 0 0 auto;
-            width: 9.5rem;
-            height: 9.5rem;
-            object-fit: cover;
-            border: 1px solid var(--line);
-            border-radius: 2px;
+        /* The bio, with a narrow column of upcoming talks beside it. */
+        .intro {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 15.5rem;
+            column-gap: 3rem;
+            align-items: start;
         }
+
+        .bio { max-width: 40rem; }
 
         /* Section heads mirror the CV: maroon small caps over a maroon rule. */
         h2 {
@@ -176,6 +190,23 @@
             color: var(--accent);
         }
 
+        .upcoming h2 {
+            margin-top: 0;
+            font-size: 1.15rem;
+        }
+
+        .upcoming ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            font-size: 0.9375rem;
+            line-height: 1.45;
+        }
+
+        .upcoming li { margin-bottom: 0.6rem; }
+
+        .upcoming .when { display: block; }
+
         h3 {
             margin: 1.3rem 0 0.5rem;
             font-size: 1.0625rem;
@@ -187,21 +218,29 @@
 
         h2 + h3 { margin-top: 0; }
 
-        /* Dated entries: date on the left, item on the right. */
-        .entries {
+        /* Papers and talks are tables: a column for each kind of information. */
+        .rows {
             list-style: none;
             margin: 0;
             padding: 0;
         }
 
-        .entries li {
+        .rows li {
             display: grid;
-            grid-template-columns: 6.5rem minmax(0, 1fr);
-            column-gap: 1rem;
-            margin-bottom: 0.7rem;
+            column-gap: 1.25rem;
+            margin-bottom: 0.65rem;
         }
 
-        .when {
+        .papers li { grid-template-columns: 6.5rem minmax(0, 1fr) 12rem; }
+
+        .talks li { grid-template-columns: 6.5rem minmax(0, 1fr) 13.5rem 8.5rem; }
+
+        /* Venue and files are two cells on a wide screen and one line on a narrow one. */
+        .talks .meta { display: contents; }
+
+        .half li { grid-template-columns: 6rem minmax(0, 1fr); }
+
+        .when, .where, .venue, .files {
             color: var(--detail);
             font-size: 0.9375rem;
             font-variant-numeric: lining-nums tabular-nums;
@@ -216,8 +255,15 @@
 
         .with { color: var(--detail); }
 
+        /* Sections that pair up side by side. */
+        .pair {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            column-gap: 3rem;
+        }
+
         /* A line that belongs to the list above it starts in the item column. */
-        .more { margin-left: 7.5rem; }
+        .more { margin-left: 7.25rem; }
 
         .software {
             margin: 0;
@@ -232,22 +278,41 @@
         }
 
         footer {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            column-gap: 2.5rem;
             margin-top: 3.5rem;
             padding-bottom: 3rem;
             color: var(--detail);
             font-size: 0.875rem;
         }
 
-        footer p { margin-bottom: 0.4rem; }
+        footer p { margin: 0 0 0.4rem; }
 
         .address { word-break: break-all; }
 
-        @media (max-width: 34rem) {
-            main { padding-top: 2rem; }
-            .masthead { gap: 1rem; }
-            h1 { font-size: 2.1rem; }
-            .portrait { width: 6.5rem; height: 6.5rem; }
-            .entries li { grid-template-columns: minmax(0, 1fr); }
+        @media (max-width: 54rem) {
+            .intro { grid-template-columns: minmax(0, 1fr) 13rem; column-gap: 2rem; }
+            .papers li, .talks li { grid-template-columns: 6.5rem minmax(0, 1fr); }
+            .papers .where { grid-column: 2; padding-top: 0; }
+            .talks .meta { display: block; grid-column: 2; color: var(--detail); font-size: 0.9375rem; }
+            .talks .venue, .talks .files { display: inline; padding-top: 0; }
+            .talks .files:not(:empty)::before { content: " ("; }
+            .talks .files:not(:empty)::after { content: ")"; }
+            .pair { column-gap: 2rem; }
+        }
+
+        @media (max-width: 38rem) {
+            .page { padding-top: 2rem; }
+            .masthead { grid-template-columns: 6rem minmax(0, 1fr); column-gap: 1rem; }
+            .portrait { width: 6rem; height: 6rem; }
+            h1 { font-size: 2rem; }
+            .contact { grid-column: 1 / -1; text-align: left; padding-top: 0.9rem; }
+            .contact .links { justify-content: flex-start; }
+            .intro, .pair, footer { grid-template-columns: minmax(0, 1fr); }
+            .upcoming { margin-top: 1.4rem; }
+            .papers li, .talks li, .half li { grid-template-columns: minmax(0, 1fr); }
+            .papers .where, .talks .meta { grid-column: 1; }
             .when { padding-top: 0; }
             .more { margin-left: 0; }
         }
@@ -255,7 +320,7 @@
         @media print {
             :root { --paper: #fff; --ink: #000; --detail: #444; }
             body { font-size: 11pt; }
-            main { padding-top: 0; }
+            .page { padding-top: 0; }
             a { text-decoration: none; }
             footer .donate { display: none; }
         }
@@ -263,201 +328,225 @@
 </head>
 <body>
 
-<main>
+<div class="page">
     <header class="masthead">
+        <img class="portrait" src="profile.png" alt="Efe Izbudak at the whiteboard" width="520" height="520" decoding="async">
         <div>
-            <h1>Efe İzbudak</h1>
-            <p>MSc student in mathematics</p>
-            <p><a href="https://www.math.uni-hamburg.de/en.html">Universität Hamburg</a></p>
-            <p class="contact"><a href="mailto:efe@liberior.org">efe@liberior.org</a></p>
-            <ul class="profiles">
+            <h1>Efe Izbudak</h1>
+            <p>MSc student in mathematics, <a href="https://www.math.uni-hamburg.de/en.html">Universität Hamburg</a></p>
+            <p>Researcher, <a href="https://metu.higherstructures.org/">Higher Structures Group</a>, METU</p>
+        </div>
+        <div class="contact">
+            <p><a href="mailto:efe@liberior.org">efe@liberior.org</a></p>
+            <ul class="links">
                 <li><a href="cv.pdf">CV</a></li>
                 <li><a href="blog/index.html">Blog</a></li>
+            </ul>
+            <ul class="links">
                 <li><a href="https://github.com/ephemer4l">GitHub</a></li>
                 <li><a href="https://orcid.org/0009-0001-2430-8902">ORCID</a></li>
                 <li><a href="https://pixelfed.social/@ephemer4l">Pixelfed</a></li>
             </ul>
         </div>
-        <img class="portrait" src="profile.png" alt="Efe İzbudak at the whiteboard" width="520" height="520" decoding="async">
     </header>
 
-    <p>I am writing my master's thesis on shifted contact structures at Universität Hamburg, under the supervision of <a href="https://www.math.uni-hamburg.de/home/dyckerhoff/">Tobias Dyckerhoff</a>. I am interested in higher structures and derived geometry. My current work develops derived contact geometry, the contact counterpart of shifted symplectic geometry.</p>
+    <main>
+        <div class="intro">
+            <div class="bio">
+                <p>I am writing my master's thesis on monodromic perverse sheaves at Universität Hamburg, under the supervision of <a href="https://www.math.uni-hamburg.de/home/dyckerhoff/">Tobias Dyckerhoff</a>. I am interested in higher structures and derived geometry. My current work develops derived contact geometry, the contact counterpart of shifted symplectic geometry.</p>
+                <p>Read my <a href="https://ephemer4l.me/speech.html">silenced valedictory address</a> to the METU Class of 2026.</p>
+            </div>
+            <aside class="upcoming">
+                <h2>Upcoming talks</h2>
+                <ul>
+                    <li><span class="when">30 Dec – 4 Jan</span>Talk series on recent work, METU, Ankara</li>
+                    <li><span class="when">29 Jan 2027</span>Seminar talk, Universität Hamburg</li>
+                </ul>
+            </aside>
+        </div>
 
-    <p>Read my <a href="https://ephemer4l.me/speech.html">silenced valedictory address</a> to the METU Class of 2026.</p>
+        <section id="papers">
+            <h2>Papers</h2>
 
-    <section id="papers">
-        <h2>Papers</h2>
+            <h3>Preprints</h3>
+            <ul class="rows papers">
+                <li>
+                    <span class="when">Sep 2026</span>
+                    <span>Monodromic Perverse Sheaves on Shifted Contact Stacks</span>
+                    <span class="where"><a href="https://arxiv.org/abs/2609.18796">arXiv:2609.18796</a></span>
+                </li>
+                <li>
+                    <span class="when">Sep 2026</span>
+                    <span>Shifted Contact Structures on Exact Symplectic Fibrations <span class="with">(with Mehmet Fırat Arıkan and Kadri İlker Berktav)</span></span>
+                    <span class="where"><a href="https://arxiv.org/abs/2609.08617">arXiv:2609.08617</a></span>
+                </li>
+                <li>
+                    <span class="when">Jun 2026</span>
+                    <span>Shifted Symplectic Fibrations and Derived Thurston Theorem <span class="with">(with Mehmet Fırat Arıkan and Kadri İlker Berktav)</span></span>
+                    <span class="where"><a href="https://arxiv.org/abs/2606.21717">arXiv:2606.21717</a>, submitted</span>
+                </li>
+                <li>
+                    <span class="when">Jun 2026</span>
+                    <span>AKSZ Construction for Shifted Contact Structures <span class="with">(with Kadri İlker Berktav)</span></span>
+                    <span class="where"><a href="https://arxiv.org/abs/2606.13866">arXiv:2606.13866</a></span>
+                </li>
+                <li>
+                    <span class="when">Jun 2026</span>
+                    <span>Equivariant Contact Darboux Quotients</span>
+                    <span class="where"><a href="https://arxiv.org/abs/2606.11179">arXiv:2606.11179</a></span>
+                </li>
+                <li>
+                    <span class="when">May 2026</span>
+                    <span>A Derived Legendrian Category for Shifted Contact Stacks <span class="with">(with Kadri İlker Berktav)</span></span>
+                    <span class="where"><a href="https://arxiv.org/abs/2605.13792">arXiv:2605.13792</a>, submitted</span>
+                </li>
+                <li>
+                    <span class="when">May 2026</span>
+                    <span>Equivariant Quotients of Derived Symplectic Spaces and Legendrian Intersection Theorem <span class="with">(with Kadri İlker Berktav)</span></span>
+                    <span class="where"><a href="https://arxiv.org/abs/2605.08394">arXiv:2605.08394</a>, submitted</span>
+                </li>
+            </ul>
 
-        <h3>Preprints</h3>
-        <ul class="entries">
-            <li>
-                <span class="when">Sep 2026</span>
-                <div>Monodromic Perverse Sheaves on Shifted Contact Stacks
-                    <span class="detail"><a href="https://arxiv.org/abs/2609.18796">arXiv:2609.18796</a></span></div>
-            </li>
-            <li>
-                <span class="when">Sep 2026</span>
-                <div>Shifted Contact Structures on Exact Symplectic Fibrations <span class="with">(with Mehmet Fırat Arıkan and Kadri İlker Berktav)</span>
-                    <span class="detail"><a href="https://arxiv.org/abs/2609.08617">arXiv:2609.08617</a></span></div>
-            </li>
-            <li>
-                <span class="when">Jun 2026</span>
-                <div>Shifted Symplectic Fibrations and Derived Thurston Theorem <span class="with">(with Mehmet Fırat Arıkan and Kadri İlker Berktav)</span>
-                    <span class="detail"><a href="https://arxiv.org/abs/2606.21717">arXiv:2606.21717</a>, submitted</span></div>
-            </li>
-            <li>
-                <span class="when">Jun 2026</span>
-                <div>AKSZ Construction for Shifted Contact Structures <span class="with">(with Kadri İlker Berktav)</span>
-                    <span class="detail"><a href="https://arxiv.org/abs/2606.13866">arXiv:2606.13866</a></span></div>
-            </li>
-            <li>
-                <span class="when">Jun 2026</span>
-                <div>Equivariant Contact Darboux Quotients
-                    <span class="detail"><a href="https://arxiv.org/abs/2606.11179">arXiv:2606.11179</a></span></div>
-            </li>
-            <li>
-                <span class="when">May 2026</span>
-                <div>A Derived Legendrian Category for Shifted Contact Stacks <span class="with">(with Kadri İlker Berktav)</span>
-                    <span class="detail"><a href="https://arxiv.org/abs/2605.13792">arXiv:2605.13792</a>, submitted</span></div>
-            </li>
-            <li>
-                <span class="when">May 2026</span>
-                <div>Equivariant Quotients of Derived Symplectic Spaces and Legendrian Intersection Theorem <span class="with">(with Kadri İlker Berktav)</span>
-                    <span class="detail"><a href="https://arxiv.org/abs/2605.08394">arXiv:2605.08394</a>, submitted</span></div>
-            </li>
-        </ul>
+            <h3>In preparation</h3>
+            <ul class="rows papers">
+                <li>
+                    <span class="when"></span>
+                    <span>Derived Surgery <span class="with">(with Kadri İlker Berktav, Mehmet Fırat Arıkan, and Hena Üçkum)</span></span>
+                    <span class="where"></span>
+                </li>
+                <li>
+                    <span class="when"></span>
+                    <span>Derived Contactomorphisms <span class="with">(with Mehmet Fırat Arıkan and Kadri İlker Berktav)</span></span>
+                    <span class="where"></span>
+                </li>
+                <li>
+                    <span class="when"></span>
+                    <span>Relative shifted contact structures and equivariant derived fibrations <span class="with">(with Mehmet Fırat Arıkan and Kadri İlker Berktav)</span></span>
+                    <span class="where"></span>
+                </li>
+            </ul>
 
-        <h3>In preparation</h3>
-        <ul class="entries">
-            <li>
-                <span class="when"></span>
-                <div>Derived Contact Surgery <span class="with">(with Kadri İlker Berktav, Mehmet Fırat Arıkan, and Hena Üçkum)</span></div>
-            </li>
-            <li>
-                <span class="when"></span>
-                <div>Derived Contactomorphisms <span class="with">(with Mehmet Fırat Arıkan and Kadri İlker Berktav)</span></div>
-            </li>
-            <li>
-                <span class="when"></span>
-                <div>Relative shifted contact structures and equivariant derived fibrations <span class="with">(with Mehmet Fırat Arıkan and Kadri İlker Berktav)</span></div>
-            </li>
-        </ul>
+            <h3>Cryptography</h3>
+            <ul class="rows papers">
+                <li>
+                    <span class="when">Aug 2026</span>
+                    <span>Sub-Cubic Homomorphic Matrix Multiplication via Self-Dual Normal Bases <span class="with">(with Kübra Kaytancı, Ferruh Özbudak, and Erkay Savaş)</span></span>
+                    <span class="where"><a href="https://eprint.iacr.org/2026/1592">IACR ePrint 2026/1592</a></span>
+                </li>
+                <li>
+                    <span class="when"></span>
+                    <span>Network Efficient Fully Homomorphic Encryption <span class="with">(with Ali Şah Özcan, Tolun Tosun, and Erkay Savaş)</span></span>
+                    <span class="where">in preparation</span>
+                </li>
+            </ul>
+        </section>
 
-        <h3>Earlier work in cryptography</h3>
-        <ul class="entries">
-            <li>
-                <span class="when">Aug 2026</span>
-                <div>Sub-Cubic Homomorphic Matrix Multiplication via Self-Dual Normal Bases <span class="with">(with Kübra Kaytancı, Ferruh Özbudak, and Erkay Savaş)</span>
-                    <span class="detail"><a href="https://eprint.iacr.org/2026/1592">IACR ePrint 2026/1592</a>, submitted</span></div>
-            </li>
-            <li>
-                <span class="when"></span>
-                <div>Network Efficient Fully Homomorphic Encryption <span class="with">(with Ali Şah Özcan, Tolun Tosun, and Erkay Savaş)</span>
-                    <span class="detail">In preparation</span></div>
-            </li>
-        </ul>
-    </section>
+        <section id="talks">
+            <h2>Selected talks</h2>
+            <ul class="rows talks">
+                <li>
+                    <span class="when">May 2026</span>
+                    <span>Contractibility in Set<sub>Δ</sub></span>
+                    <span class="meta"><span class="venue">METU</span> <span class="files"><a href="https://ephemer4l.me/notes/contractibility.pdf">notes</a></span></span>
+                </li>
+                <li>
+                    <span class="when">Apr 2026</span>
+                    <span>Basics of Set<sub>Δ</sub>, three talks</span>
+                    <span class="meta"><span class="venue">METU</span> <span class="files"><a href="https://ephemer4l.me/notes/basics_of_sset.pdf">notes</a></span></span>
+                </li>
+                <li>
+                    <span class="when">Dec 2025</span>
+                    <span>Constructing Spaces</span>
+                    <span class="meta"><span class="venue">METU</span> <span class="files"><a href="https://ephemer4l.me/notes/spaces.pdf">notes</a></span></span>
+                </li>
+                <li>
+                    <span class="when">Dec 2025</span>
+                    <span>Moduli Problems and Stacks</span>
+                    <span class="meta"><span class="venue">METU</span> <span class="files"><a href="https://ephemer4l.me/notes/genesis_of_stacks.pdf">notes</a></span></span>
+                </li>
+                <li>
+                    <span class="when">Sep 2024</span>
+                    <span>All Morphisms Are Equal, But Some Morphisms Are More Equal Than Others</span>
+                    <span class="meta"><span class="venue"><a href="https://sites.google.com/view/drp-turkey/">DRP Türkiye</a>, Sabanci University</span> <span class="files"><a href="https://www.youtube.com/watch?v=7a13k4S1eok">video</a>, <a href="https://ephemer4l.me/reports/DRP_Report.pdf">report</a>, <a href="https://ephemer4l.me/presentations/DRP_Presentation.pdf">slides</a></span></span>
+                </li>
+                <li>
+                    <span class="when">2024–2025</span>
+                    <span>Six talks in cryptography
+                        <span class="detail">Slides: <a href="https://ephemer4l.me/presentations/Sparse%20Packing%20for%20CKKS.pdf">Sparse Packing for CKKS</a>; <a href="https://ephemer4l.me/presentations/Lattice-Based%20Foundations%20of%20Homomorphic%20Encryption.pdf">Lattice-Based Foundations of Homomorphic Encryption</a>; <a href="https://ephemer4l.me/presentations/Fast%20Multiplication%20and%20PLWE-RLWE%20Equivalence.pdf">Fast Multiplication and PLWE-RLWE Equivalence</a>; <a href="https://ephemer4l.me/presentations/Cryptanalysis%20of%20PLWE%20Based%20on%20Zero-Trace%20Quadratic%20Roots.pdf">Cryptanalysis of PLWE Based on Zero-Trace Quadratic Roots</a>; <a href="https://ephemer4l.me/presentations/hermes.pdf">HERMES Ring Packing</a>; <a href="https://ephemer4l.me/presentations/ccmm.pdf">Ciphertext-Ciphertext Matrix Multiplication</a></span></span>
+                    <span class="meta"><span class="venue">Sabanci University, METU and online</span> <span class="files"></span></span>
+                </li>
+            </ul>
+        </section>
 
-    <section id="talks">
-        <h2>Selected talks</h2>
-        <ul class="entries">
-            <li>
-                <span class="when">May 2026</span>
-                <div>Contractibility in Set<sub>Δ</sub>
-                    <span class="detail">METU (<a href="https://ephemer4l.me/notes/contractibility.pdf">notes</a>)</span></div>
-            </li>
-            <li>
-                <span class="when">Apr 2026</span>
-                <div>Basics of Set<sub>Δ</sub>, three talks
-                    <span class="detail">METU (<a href="https://ephemer4l.me/notes/basics_of_sset.pdf">notes</a>)</span></div>
-            </li>
-            <li>
-                <span class="when">Dec 2025</span>
-                <div>Constructing Spaces
-                    <span class="detail">METU (<a href="https://ephemer4l.me/notes/spaces.pdf">notes</a>)</span></div>
-            </li>
-            <li>
-                <span class="when">Dec 2025</span>
-                <div>Moduli Problems and Stacks
-                    <span class="detail">METU (<a href="https://ephemer4l.me/notes/genesis_of_stacks.pdf">notes</a>)</span></div>
-            </li>
-            <li>
-                <span class="when">Sep 2024</span>
-                <div>All Morphisms Are Equal, But Some Morphisms Are More Equal Than Others
-                    <span class="detail"><a href="https://sites.google.com/view/drp-turkey/">DRP Türkiye</a>, Sabanci University (<a href="https://www.youtube.com/watch?v=7a13k4S1eok">video</a>, <a href="https://ephemer4l.me/reports/DRP_Report.pdf">report</a>, <a href="https://ephemer4l.me/presentations/DRP_Presentation.pdf">slides</a>)</span></div>
-            </li>
-            <li>
-                <span class="when">2024–2025</span>
-                <div>Six talks in cryptography, at Sabanci University, METU and online
-                    <span class="detail">Slides: <a href="https://ephemer4l.me/presentations/Sparse%20Packing%20for%20CKKS.pdf">Sparse Packing for CKKS</a>; <a href="https://ephemer4l.me/presentations/Lattice-Based%20Foundations%20of%20Homomorphic%20Encryption.pdf">Lattice-Based Foundations of Homomorphic Encryption</a>; <a href="https://ephemer4l.me/presentations/Fast%20Multiplication%20and%20PLWE-RLWE%20Equivalence.pdf">Fast Multiplication and PLWE-RLWE Equivalence</a>; <a href="https://ephemer4l.me/presentations/Cryptanalysis%20of%20PLWE%20Based%20on%20Zero-Trace%20Quadratic%20Roots.pdf">Cryptanalysis of PLWE Based on Zero-Trace Quadratic Roots</a>; <a href="https://ephemer4l.me/presentations/hermes.pdf">HERMES Ring Packing</a>; <a href="https://ephemer4l.me/presentations/ccmm.pdf">Ciphertext-Ciphertext Matrix Multiplication</a></span></div>
-            </li>
-        </ul>
-    </section>
+        <div class="pair">
+            <section id="education" class="half">
+                <h2>Education</h2>
+                <ul class="rows">
+                    <li>
+                        <span class="when">2026–2027</span>
+                        <div>MSc in Mathematics, <a href="https://www.math.uni-hamburg.de/en.html">Universität Hamburg</a>
+                            <span class="detail">Thesis: <em>Monodromic Perverse Sheaves on Shifted Contact Stacks</em>, supervised by Tobias Dyckerhoff; funded by a DAAD-TEV Master's Scholarship; expected September 2027</span></div>
+                    </li>
+                    <li>
+                        <span class="when">2022–2026</span>
+                        <div>BSc in Mathematics, <a href="https://math.metu.edu.tr">Middle East Technical University</a>
+                            <span class="detail">GPA 4.00/4.00, ranked first in the university</span></div>
+                    </li>
+                </ul>
+            </section>
 
-    <section id="education">
-        <h2>Education</h2>
-        <ul class="entries">
-            <li>
-                <span class="when">2026–2027</span>
-                <div>MSc in Mathematics, <a href="https://www.math.uni-hamburg.de/en.html">Universität Hamburg</a>
-                    <span class="detail">Thesis: <em>Shifted Contact Structures</em>, supervised by Tobias Dyckerhoff; funded by a DAAD-TEV Master's Scholarship; expected September 2027</span></div>
-            </li>
-            <li>
-                <span class="when">2022–2026</span>
-                <div>BSc in Mathematics, <a href="https://math.metu.edu.tr">Middle East Technical University</a>
-                    <span class="detail">GPA 4.00/4.00, ranked first in the university</span></div>
-            </li>
-        </ul>
-    </section>
+            <section id="research" class="half">
+                <h2>Research experience</h2>
+                <ul class="rows">
+                    <li>
+                        <span class="when">2026–</span>
+                        <div><a href="https://metu.higherstructures.org/">Higher Structures Group</a>, Middle East Technical University
+                            <span class="detail">Shifted contact structures on derived stacks, with <a href="https://sites.google.com/view/kadriilkerberktav/home">Kadri İlker Berktav</a></span></div>
+                    </li>
+                    <li>
+                        <span class="when">2024–2026</span>
+                        <div>Cryptography and Information Security Group, <a href="https://sabanciuniv.edu">Sabanci University</a>
+                            <span class="detail">Algebraic and approximation-theoretic techniques for homomorphic encryption scheme optimization; client-efficient fully homomorphic encryption</span></div>
+                    </li>
+                    <li>
+                        <span class="when">2024, 2025</span>
+                        <div>Program for Undergraduate Research (PURE), Sabanci University
+                            <span class="detail">Supervised by Erkay Savaş. Implemented CKKS bootstrapping and GPU-accelerated algorithms; supervised undergraduate implementation of TFHE (<a href="https://ephemer4l.me/reports/PURE_Final_Report_2024.pdf">2024 report</a>, <a href="https://ephemer4l.me/reports/PURE_Final_Report_2025.pdf">2025 report</a>)</span></div>
+                    </li>
+                </ul>
+            </section>
+        </div>
 
-    <section id="research">
-        <h2>Research experience</h2>
-        <ul class="entries">
-            <li>
-                <span class="when">2026–</span>
-                <div><a href="https://ephemer4l.me/higherstructures/#about">Higher Structures Group</a>, Middle East Technical University
-                    <span class="detail">Shifted contact structures on derived stacks, with <a href="https://sites.google.com/view/kadriilkerberktav/home">Kadri İlker Berktav</a></span></div>
-            </li>
-            <li>
-                <span class="when">2024–2026</span>
-                <div>Cryptography and Information Security Group, <a href="https://sabanciuniv.edu">Sabanci University</a>
-                    <span class="detail">Algebraic and approximation-theoretic techniques for homomorphic encryption scheme optimization; client-efficient fully homomorphic encryption</span></div>
-            </li>
-            <li>
-                <span class="when">2024, 2025</span>
-                <div>Program for Undergraduate Research (PURE), Sabanci University
-                    <span class="detail">Supervised by Erkay Savaş. Implemented CKKS bootstrapping and GPU-accelerated algorithms; supervised undergraduate implementation of TFHE (<a href="https://ephemer4l.me/reports/PURE_Final_Report_2024.pdf">2024 report</a>, <a href="https://ephemer4l.me/reports/PURE_Final_Report_2025.pdf">2025 report</a>)</span></div>
-            </li>
-        </ul>
-    </section>
+        <div class="pair">
+            <section id="blog" class="half">
+                <h2>Blog</h2>
+                <ul class="rows">
+                    <li>
+                        <span class="when">Jul 2026</span>
+                        <div><a href="blog/confluence-bloatware.html">The Digital Shackles of Proprietary Bloatware: Why Confluence is an Insult to Our Cryptographic Mission</a></div>
+                    </li>
+                </ul>
+                <p class="more"><a href="blog/index.html">All posts</a></p>
+            </section>
 
-    <section id="blog">
-        <h2>Blog</h2>
-        <ul class="entries">
-            <li>
-                <span class="when">Jul 2026</span>
-                <div><a href="blog/confluence-bloatware.html">The Digital Shackles of Proprietary Bloatware: Why Confluence is an Insult to Our Cryptographic Mission</a></div>
-            </li>
-        </ul>
-        <p class="more"><a href="blog/index.html">All posts</a></p>
-    </section>
-
-    <section id="software">
-        <h2>Software</h2>
-        <p>I have maintained packages on Gentoo Linux as a proxied maintainer and operate a Tor relay to support global internet freedom. Some of my software:</p>
-        <ul class="software">
-            <li><a href="https://github.com/ephemer4l/confluence-latex-injector"><code>confluence-latex-injector</code></a>: a local-first script to compile LaTeX mathematics and brute-force the ADF JSON directly into Confluence.</li>
-            <li><a href="https://github.com/ephemer4l/pm"><code>pm</code></a>: a tiny shell script to manage your passwords securely.</li>
-            <li><a href="https://github.com/ephemer4l/gp"><code>gp</code></a>: a tiny shell script to generate strong, secure passwords.</li>
-            <li><a href="https://packages.gentoo.org/maintainer/efe.izbudak@metu.edu.tr">Gentoo packages</a> I maintain on the ::gentoo repository, such as <code>sc-im</code> and <code>mutt-wizard</code>.</li>
-            <li>Other scripts, dotfiles and open-source contributions on <a href="https://github.com/ephemer4l">GitHub</a>.</li>
-        </ul>
-    </section>
-</main>
+            <section id="software">
+                <h2>Software</h2>
+                <p>I have maintained packages on Gentoo Linux as a proxied maintainer and operate a Tor relay to support global internet freedom. Some of my software:</p>
+                <ul class="software">
+                    <li><a href="https://github.com/ephemer4l/confluence-latex-injector"><code>confluence-latex-injector</code></a>: a local-first script to compile LaTeX mathematics and brute-force the ADF JSON directly into Confluence.</li>
+                    <li><a href="https://github.com/ephemer4l/pm"><code>pm</code></a>: a tiny shell script to manage your passwords securely.</li>
+                    <li><a href="https://github.com/ephemer4l/gp"><code>gp</code></a>: a tiny shell script to generate strong, secure passwords.</li>
+                    <li><a href="https://packages.gentoo.org/maintainer/efe.izbudak@metu.edu.tr">Gentoo packages</a> I maintain on the ::gentoo repository, such as <code>sc-im</code> and <code>mutt-wizard</code>.</li>
+                    <li>Other scripts, dotfiles and open-source contributions on <a href="https://github.com/ephemer4l">GitHub</a>.</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+</div>
 
 <footer>
     <p class="donate">Donations in Monero (<a href="xmr-qr.png">QR code</a>): <code class="address">89aSeF89zPFFpNBUk3g1KkVMSuLWrRmQYKjeWZUo3C26X1iptBVjfSnZY6WvMBrahkhhvzZw53Mnd7zjVUxJVz8LT8hjQZv</code></p>
-    <p>Last updated October 2026.</p>
+    <p>Last updated December 2026.</p>
 </footer>
 
 </body>
